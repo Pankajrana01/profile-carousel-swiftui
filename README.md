@@ -2,6 +2,17 @@
 
 <img src="https://i.postimg.cc/mgBkdCqT/photo-collage-png.png" width="300"/>
 
+<img src="https://i.postimg.cc/mz1HpfV1/Simulator-Screenshot-i-Phone-17-Pro-2026-07-16-at-18-02-57.png" width="300"/>
+
+<img src="https://i.postimg.cc/ph5FcbkZ/Simulator-Screenshot-i-Phone-17-Pro-2026-07-16-at-18-03-00.png" width="300"/>
+
+<img src="https://i.postimg.cc/gL96fSB3/Simulator-Screenshot-i-Phone-17-Pro-2026-07-16-at-18-03-05.png" width="300"/>
+
+<img src="https://i.postimg.cc/N2hrWJP8/Simulator-Screenshot-i-Phone-17-Pro-2026-07-16-at-18-03-13.png" width="300"/>
+
+<img src="https://i.postimg.cc/QKLWR4np/Simulator-Screenshot-i-Phone-17-Pro-2026-07-16-at-18-03-16.png" width="300"/>
+
+
 
 A SwiftUI profile card component with a Tinder/Hinge-style swipeable card
 stack, an expandable "full profile" glass sheet, and a matching filter
