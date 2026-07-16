@@ -1,5 +1,8 @@
 # ProfileCarouselView
 
+<img src="[![photo-collage-png.png](https://i.postimg.cc/mgBkdCqT/photo-collage-png.png)](https://postimg.cc/qzDpqh4F)" width="300"/>
+
+
 A SwiftUI profile card component with a Tinder/Hinge-style swipeable card
 stack, an expandable "full profile" glass sheet, and a matching filter
 sheet — all built with native SwiftUI, no third-party dependencies.
@@ -19,19 +22,6 @@ sheet — all built with native SwiftUI, no third-party dependencies.
    `sampleProfiles` if you'd rather use different ones.
 3. Set `ProfileCarouselView()` as your root view (or push/present it) to
    try it out. A `#Preview` is included for canvas previews.
-
-```swift
-import SwiftUI
-
-@main
-struct MyApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ProfileCarouselView()
-        }
-    }
-}
-```
 
 ## What's included
 
