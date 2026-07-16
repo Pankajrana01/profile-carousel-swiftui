@@ -1,6 +1,6 @@
 # ProfileCarouselView
 
-<img src="[![photo-collage-png.png](https://i.postimg.cc/mgBkdCqT/photo-collage-png.png)](https://postimg.cc/qzDpqh4F)" width="300"/>
+<img src="https://i.postimg.cc/mgBkdCqT/photo-collage-png.png" width="300"/>
 
 
 A SwiftUI profile card component with a Tinder/Hinge-style swipeable card
