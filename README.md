@@ -95,4 +95,18 @@ dark palette instead of the default white iOS sheet background.
   unusual project setup.
 - `.presentationBackground(...)` (used on `FilterView`) requires
   iOS 16.4+. On earlier deployment targets, remove it and theme the
-  sheet via a `UIHostingController` background workaround instead.
+  sheet via a `UIHostingController` background workaround instead. 
+
+
+🚀 Built With
+
+Swift • SwiftUI • Gestures • Animations • Haptics • iOS
+
+🔗 Connect & Explore
+
+LinkedIn Project Showcase:
+https://lnkd.in/p/gxgVPMqh
+
+If you like this project, don't forget to ⭐ star the repository!
+
+Designed & Developed with ❤️ using SwiftUI
